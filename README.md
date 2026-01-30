@@ -56,7 +56,7 @@ Coming soon to Chrome Web Store.
 For developers:
 ```bash
 # Clone repo
-git clone https://github.com/jessica-singh79/AnalyzeError.git
+git clone https://github.com/jessicasingh79/n8n-Error-Analyzer.git
 
 # Install backend dependencies
 cd backend
@@ -72,7 +72,7 @@ npm start
 ## Built By
 
 **Jessica Singh**  
-Applications Administrator | Data Analytics | Building AI-Powered Tools
+Business Intelligence Analyst | Data Analytics | Building AI-Powered Tools
 
 - LinkedIn: https://www.linkedin.com/in/jessicasingh1998/
 
